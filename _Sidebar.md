@@ -1,0 +1,9 @@
+- [Home](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki)
+  - [Team](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/Team)
+  - [Team Rules](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/Team-rules)
+- Document
+  - [DataBase chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/DataBase-chart)
+  - [Flow chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/Flow-chart)
+  - [Stack chart](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/Stack-chart)
+  - [API Document](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/API-Document)
+  - [Demo video](https://github.com/HOT-House-of-tomorrow/house-of-tomorrow-master/wiki/Demo-video)
