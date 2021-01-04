@@ -1,0 +1,1 @@
+![스택 아키텍쳐](https://user-images.githubusercontent.com/65662469/103530620-1609ca00-4ecb-11eb-9025-de13e31cf5f5.png)
